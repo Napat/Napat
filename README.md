@@ -6,7 +6,14 @@ Software engineer in Thailand. I build Go services and developer tools.
 
 ## AI
 
-[<img src="./raphael-wave.gif" width="64" align="middle" alt=""> **Raphael, Lord of Wisdom**](https://codex-pets.net/#/pets/raphael-rimuru-slime) is my animated Codex pet.
+<p>
+  <a href="https://codex-pets.net/#/pets/raphael-rimuru-slime">
+    <picture>
+      <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Napat/Napat/master/raphael-wave.gif">
+      <img src="./raphael-still.png" width="64" height="69" align="middle" alt="">
+    </picture>
+    <strong>Raphael, Lord of Wisdom</strong></a> is my animated Codex pet.
+</p>
 
 - [MCP Server using Golang](https://github.com/Napat/mcpserver-demo)
 - [Ollama DeepSeek: Local AI Chatbot Demo](https://github.com/Napat/deepseek-stack)
