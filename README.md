@@ -1,10 +1,9 @@
 [![Napat at his computer overlooking Bangkok at dusk](./napat-at-dusk.webp)](https://napat.github.io/)
 
 <p align="center">
-  Hi, I’m <strong>Joe</strong> (โจ้). I lead a backend team at Codefin in Bangkok and build developer tools in Go.<br>
-  <a href="https://napat.github.io/">เว็บภาษาไทย</a> &nbsp;·&nbsp;
-  <a href="https://napat.github.io/en/">English</a> &nbsp;·&nbsp;
-  <a href="https://napat.github.io/en/#experience">Experience</a> &nbsp;·&nbsp;
+  Hi, I’m <strong>Joe</strong> (โจ้). I build backend services in Go and tools for other developers.<br>
+  <a href="https://napat.github.io/">Website (EN)</a> &nbsp;·&nbsp;
+  <a href="https://napat.github.io/th/">ภาษาไทย</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/napatrc/">LinkedIn</a><br>
   <a href="./PROJECTS.md">Projects &amp; notes</a> &nbsp;·&nbsp;
   <a href="https://medium.com/@napatrc">Medium</a> &nbsp;·&nbsp;
@@ -52,7 +51,7 @@
   <a href="https://napat.github.io/golang_2d_snake_game/">
     <img src="./icons/snake.webp" width="48" height="48" align="left" alt="">
     <strong>Snake in Go</strong></a><br>
-  I built the game in the banner with Go and WebAssembly.
+  A browser game I built with Go and WebAssembly.
 </p>
 
 <details>
