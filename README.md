@@ -1,7 +1,11 @@
-![Napat — a pixel art view of Bangkok at dusk, with Snake on the monitor and a blue slime on the desk](./bangkok-at-dusk.webp)
+[![Napat at his computer overlooking Bangkok at dusk](./napat-at-dusk.webp)](https://napat.github.io/)
 
 <p align="center">
-  I’m a software engineer in Thailand. I build <strong>Go services</strong> and <strong>developer tools</strong>.<br>
+  Hi, I’m <strong>Joe</strong> (โจ้). I lead a backend team at Codefin in Bangkok and build developer tools in Go.<br>
+  <a href="https://napat.github.io/">เว็บภาษาไทย</a> &nbsp;·&nbsp;
+  <a href="https://napat.github.io/en/">English</a> &nbsp;·&nbsp;
+  <a href="https://napat.github.io/en/#experience">Experience</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/napatrc/">LinkedIn</a><br>
   <a href="./PROJECTS.md">Projects &amp; notes</a> &nbsp;·&nbsp;
   <a href="https://medium.com/@napatrc">Medium</a> &nbsp;·&nbsp;
   <a href="https://napat.github.io/golang_2d_snake_game/web/index.html">Play Snake</a>
