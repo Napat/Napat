@@ -2,7 +2,9 @@
 
 <p align="center">
   I’m a software engineer in Thailand. I build <strong>Go services</strong> and <strong>developer tools</strong>.<br>
-  <a href="./PROJECTS.md">Projects &amp; notes</a> &nbsp;·&nbsp; <a href="https://napat.github.io/golang_2d_snake_game/web/index.html">Play Snake</a>
+  <a href="./PROJECTS.md">Projects &amp; notes</a> &nbsp;·&nbsp;
+  <a href="https://medium.com/@napatrc">Medium</a> &nbsp;·&nbsp;
+  <a href="https://napat.github.io/golang_2d_snake_game/web/index.html">Play Snake</a>
 </p>
 
 ## AI
