@@ -1,5 +1,12 @@
 # Projects & notes
 
+## AI
+
+- [Napat Agent Skills](https://github.com/Napat/skills) — skills for Go services, technical specs, handoffs, and visual guides
+- [Raphael, Lord of Wisdom](https://codex-pets.net/#/pets/raphael-rimuru-slime) — an animated Codex pet
+- [MCP server in Go](https://github.com/Napat/mcpserver-demo)
+- [Local chat with DeepSeek and Ollama](https://github.com/Napat/deepseek-stack)
+
 ## Golang
 
 - [Snake Game using Ebiten UI Engine and WebAssembly](https://napat.github.io/golang_2d_snake_game/)
@@ -33,9 +40,3 @@
 
 - [Golang Vscode Setup](https://napat.github.io/vscode/golang.html)
 - [Vscode Extensions](https://napat.github.io/vscode/extensions.html)
-
-## AI
-
-- [Raphael, Lord of Wisdom](https://codex-pets.net/#/pets/raphael-rimuru-slime) — an animated Codex pet
-- [MCP Server using Golang](https://github.com/Napat/mcpserver-demo)
-- [Ollama DeepSeek: Local AI Chatbot Demo](https://github.com/Napat/deepseek-stack)
